@@ -32,4 +32,4 @@ A Java-based Student Management System using JDBC and MySQL to manage student re
 This project was developed to understand Java programming, JDBC connectivity, MySQL database operations, and CRUD operations.
 
 ## Author
-Vibin Dipak
+Vibin Dipak k
